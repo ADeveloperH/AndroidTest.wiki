@@ -40,29 +40,29 @@
 	2、解决帧动画耗费大量内存问题
 	3、封装请求失败页面状态管理，使用Builder模式，完美适用Activity、Fragment等
 
-permission
+**permission**
 	用来测试权限适配相关代码，暂未加入代码
 
-service_process
+**service_process**
 	Service使用及多进程通信使用测试代码
 
-splash_navi
+**splash_navi**
 	启动页完美适配虚拟键盘遮挡问题
 
-timestamp
+**timestamp**
 	用来实现同服务端时间同步的方案，监听系统时间改变的广播等
 
-traffic
+**traffic**
 	适配Android N统计应用使用流量Demo
 	
-viewpager_fragment
+**viewpager_fragment**
 	Viewpager使用FragmentPagerAdapter动态删除增加Fragment功能
 
-webviewdownload
+**webviewdownload**
 	实现webview内部下载pdf等文件功能。	
 	
-webviewtest
+**webviewtest**
 	Android WebView控件使用测试，实现监听开始滑动和滑动停止状态功能
 
-windowmanager
+**windowmanager**
 	WindowManager使用时权限问题解决测试代码，Decorview Dialog 对比显示功能完成

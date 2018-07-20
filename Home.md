@@ -3,39 +3,39 @@
 
 分支简介：
 
-master（下边所有分支都基于master）
+**master**（下边所有分支都基于master）
 	1、加入butterknife依赖
 	2、错误日志收集
 
-activity_task_test
+**activity_task_test**
 	Activity栈测试
 	出现并解决问题：
 		360加固后首次启动。进入其他页面后点击home键退到桌面。再次点击桌面图标，会重新到SplashActivity。
 		此时!isTaskRoot() == true，杀掉进程后，再次重复相同的操作不会出现该问题(不加固也不会有此问题)
 		
-customer_scheme
+**customer_scheme**
 	1、DiskLruCache基本功能使用的Demo,okhttp同步异步请求测试
 	2、H5通过自定义scheme唤起客户端某个页面并实现传参功能及兼容性测试
 
-frameanimation
+**frameanimation**
 	优化系统帧动画内存占用问题，解决释放系统帧动画内存问题，分析图片内存占用，BitmapFactory.decodeStream和BitmapFactory.decodeResource加载的区别。
 	
-glideloader_test
+**glideloader_test**
 	加入Glide依赖，可以进行Glide的API使用测试	
 
-gson
+**gson**
 	加入Gson依赖，Gson解析对比JsonObject，可进行Gson相关API测试		
 	
-NavigationBar
+**NavigationBar**
 	获取真实的导航栏高度。适配不同手机
 	
-okhttp
+**okhttp**
 	添加okhttp和disklrucache依赖,DiskLruCache基本功能使用的Demo,okhttp同步异步请求测试
 	
-PullableRefresh_webview
+**PullableRefresh_webview**
 	下拉刷新嵌套WebView解决冲突
 		
-pageloadstatedemo
+**pageloadstatedemo**
 	1、完美集成TabLayout使用Demo
 	2、解决帧动画耗费大量内存问题
 	3、封装请求失败页面状态管理，使用Builder模式，完美适用Activity、Fragment等

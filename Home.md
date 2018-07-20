@@ -12,10 +12,16 @@
 	出现并解决问题：
 		360加固后首次启动。进入其他页面后点击home键退到桌面。再次点击桌面图标，会重新到SplashActivity。
 		此时!isTaskRoot() == true，杀掉进程后，再次重复相同的操作不会出现该问题(不加固也不会有此问题)
-		
+
+**Alibaba_vlayout**
+	阿里开源框架vlayout的使用
+
 **customer_scheme**
 	1、DiskLruCache基本功能使用的Demo,okhttp同步异步请求测试
 	2、H5通过自定义scheme唤起客户端某个页面并实现传参功能及兼容性测试
+
+**circleprogress**
+	自定义环形圆弧进度条实现
 
 **frameanimation**
 	优化系统帧动画内存占用问题，解决释放系统帧动画内存问题，分析图片内存占用，BitmapFactory.decodeStream和BitmapFactory.decodeResource加载的区别。
@@ -25,7 +31,13 @@
 
 **gson**
 	加入Gson依赖，Gson解析对比JsonObject，可进行Gson相关API测试		
-	
+
+**hotfix_byself**
+	模拟实现热修复功能
+
+**jni**
+	AndroidStudio中jni开发实现demo
+
 **NavigationBar**
 	获取真实的导航栏高度。适配不同手机
 	

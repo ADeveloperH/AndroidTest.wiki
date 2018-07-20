@@ -38,6 +38,9 @@
 **jni**
 	AndroidStudio中jni开发实现demo
 
+**memoryanalyse**
+	内存分析分支
+
 **NavigationBar**
 	获取真实的导航栏高度。适配不同手机
 	
@@ -55,20 +58,29 @@
 **permission**
 	用来测试权限适配相关代码，暂未加入代码
 
+**recyclerView_copyright**
+	实现RecyclerView固定底部item的功能
+
 **service_process**
 	Service使用及多进程通信使用测试代码
 
 **splash_navi**
 	启动页完美适配虚拟键盘遮挡问题
 
+**support_test**
+	android中support相关特性测试的demo分支
+
 **timestamp**
 	用来实现同服务端时间同步的方案，监听系统时间改变的广播等
 
 **traffic**
 	适配Android N统计应用使用流量Demo
-	
-**viewpager_fragment**
-	Viewpager使用FragmentPagerAdapter动态删除增加Fragment功能
+
+**traffic**
+	适配Android N统计应用使用流量Demo
+
+**verticalmarquee**
+	垂直方向跑马灯和动态切换效果结合实现的Demo分支
 
 **webviewdownload**
 	实现webview内部下载pdf等文件功能。	
